@@ -1,0 +1,200 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Georgia, serif;
+  background: linear-gradient(
+    135deg,
+    #ffe0ec,
+    #ffc1d9,
+    #fff0f5
+  );
+  color: #a33b68;
+}
+
+#birthday-page {
+  width: 100%;
+  min-height: 100vh;
+  padding: 40px 18px;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+}
+
+p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+#cake {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin: 20px auto;
+  padding: 18px 25px;
+  background: #ff8fba;
+  color: white;
+  border: 2px solid white;
+  border-radius: 30px;
+  font-size: 1.1rem;
+  cursor: pointer;
+}
+
+.cake {
+  font-size: 5rem;
+  display: inline-block;
+  animation: cakeBounce 1.5s infinite ease-in-out;
+}
+
+@keyframes cakeBounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-15px); }
+}
+
+.photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  width: 100%;
+  max-width: 600px;
+  margin: 35px auto;
+}
+
+.polaroid {
+  width: 100%;
+  min-width: 0;
+  padding: 13px;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px #a33b6840;
+}
+
+.polaroid:nth-child(1) {
+  transform: rotate(-3deg);
+}
+
+.polaroid:nth-child(2) {
+  transform: rotate(3deg);
+}
+
+.photo-placeholder {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  background: #ffe1ec;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  overflow: hidden;
+  font-size: 0.9rem;
+}
+
+.polaroid p {
+  margin: 12px 0 3px;
+  font-size: 0.95rem;
+}
+
+.letter {
+  width: 100%;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 35px 28px;
+  background: #fffafd;
+  border: 1px solid #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px #a33b6825;
+}
+
+.letter h2 {
+  font-size: 2rem;
+  margin-bottom: 22px;
+  color: #a33b68;
+}
+
+.letter textarea {
+  display: block;
+  width: 100%;
+  min-height: 180px;
+  padding: 18px;
+  margin: 0 auto 18px;
+  border: 2px solid #f5b3cd;
+  border-radius: 14px;
+  background: #fff0f5;
+  color: #80304f;
+  font-family: Georgia, serif;
+  font-size: 1.1rem;
+  line-height: 1.7;
+  resize: vertical;
+  outline: none;
+}
+
+.letter textarea:focus {
+  border-color: #e77ba6;
+  box-shadow: 0 0 10px #f5b3cd80;
+}
+
+.letter button {
+  display: inline-block;
+  padding: 14px 30px;
+  border: none;
+  border-radius: 30px;
+  background: #e77ba6;
+  color: white;
+  font-family: Georgia, serif;
+  font-size: 1.05rem;
+  cursor: pointer;
+  box-shadow: 0 5px 12px #a33b6830;
+  transition: 0.3s ease;
+}
+
+.letter button:hover {
+  background: #c95686;
+  transform: translateY(-2px);
+}
+
+.photo-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 480px) {
+  #birthday-page {
+    padding: 30px 14px;
+  }
+
+  h1 {
+    font-size: 2.1rem;
+  }
+
+  .photos {
+    gap: 13px;
+  }
+
+  .polaroid {
+    padding: 9px;
+  }
+
+  .letter {
+    padding: 28px 18px;
+    margin-top: 35px;
+  }
+
+  .letter h2 {
+    font-size: 1.7rem;
+  }
+
+  .letter textarea {
+    min-height: 160px;
+    font-size: 1rem;
+  }
+}
